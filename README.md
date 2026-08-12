@@ -19,19 +19,13 @@
 
 ## Overview
 
-Superstore Sales with Streamlit is a data visualization and analysis project that uses the Streamlit framework to create an interactive web application for exploring and analyzing sales data from a superstore. This project aims to provide an easy-to-use interface for users to gain insights into sales trends, Sales performance, product performance, Shippin analysis and Location analysis.
+Superstore Sales with Streamlit is a data visualization and analysis project that uses the Streamlit framework to create an interactive web application for exploring and analyzing sales data from a superstore. This project aims to provide an easy-to-use interface for users to gain insights into sales trends, sales performance, product performance, shipping analysis and location analysis.
 
 ## Deployment
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tushar2704-superstore-dashboard.streamlit.app/)
-
-
-
-## Preview
-![3dash](https://github.com/tushar2704/Superstore-Sales-Dashboard-with-Streamlit/assets/66141195/ca77655e-b101-44e9-b5e7-fcdbf5aae388)
-
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://superstore-sales-dashboard.streamlit.app/)
 
 ## Dataset
-- Stored in cloud on personal <a href="https://www.linkedin.com/in/tusharaggarwalinseec/">![Supabase](https://img.shields.io/badge/Supabase-3FCF8E.svg?style=for-the-badge&logo=Supabase&logoColor=white)</a> on POSTGRSQL server
+- Superstore sales dataset stored in `data_query/superstore.csv` and `src/data/Superstore.csv`
 
 ## Features
 
@@ -44,39 +38,39 @@ Superstore Sales with Streamlit is a data visualization and analysis project tha
 
 ## Project Structure
 
-The project repository is organized as follows:
-
+```
+├── README.md               <- Project README
+├── requirements.txt        <- Python dependencies
+├── .streamlit/
+│   └── config.toml         <- Streamlit theme configuration
+├── data_query/
+│   ├── superstore.csv      <- Main dataset (CSV)
+│   └── db.sql              <- SQL queries
+├── reports/                <- Reports and analysis outputs
+└── src/
+    ├── data/               <- Source datasets
+    │   ├── Superstore.csv
+    │   └── superstore_original.xls
+    └── images/             <- Project images and assets
 ```
 
-├── LICENSE
-├── README.md           <- README .
-├── notebooks           <- Folder containing the final reports/results of this project.
-│   │
-│   └── bank_german_customer_segmentation.py   <- Final notebook for the project.
-├── reports            <- Folder containing the final reports/results of this project.
-│   │
-│   └── Pizza_Sales_Report.pdf   <- Final analysis report in PDF.
-│   
-├── src                <- Source for this project.
-│   │
-│   └── data           <- Datasets used and collected for this project.
-|   └── model          <- Model.
+## Getting Started
+
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the app
+streamlit run app.py
 ```
+
 ## License
 
-Due to the extensive time invested in code development and in consideration of privacy concerns, the source code for the application is currently not publicly accessible. Should anyone have an interest in obtaining access to the code, please do not hesitate to contact me directly. Your understanding is greatly appreciated. Thank you
+This project is open for educational and personal use.
 
 ## Author
-- <ins><b>©2023 Tushar Aggarwal. All rights reserved</b></ins>
-- <b>[LinkedIn](https://www.linkedin.com/in/tusharaggarwalinseec/)</b>
-- <b>[Medium](https://medium.com/@tushar_aggarwal)</b> 
-- <b>[Tushar-Aggarwal.com](https://www.tushar-aggarwal.com/)</b>
-- <b>[New Kaggle](https://www.kaggle.com/tagg27)</b> 
+- <ins><b>©2024 VAHEEKA15. All rights reserved</b></ins>
+- <b>[GitHub](https://github.com/VAHEEKA15)</b>
 
-## Contact me!
-If you have any questions, suggestions, or just want to say hello, you can reach out to us at [Tushar Aggarwal](mailto:info@tushar-aggarwal.com). We would love to hear from you!
-
-
-
-
-
+## Contact
+If you have any questions or suggestions, feel free to open an issue or reach out via GitHub.
