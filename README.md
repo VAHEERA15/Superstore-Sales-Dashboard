@@ -69,8 +69,8 @@ streamlit run app.py
 This project is open for educational and personal use.
 
 ## Author
-- <ins><b>©2024 VAHEEKA15. All rights reserved</b></ins>
-- <b>[GitHub](https://github.com/VAHEEKA15)</b>
+- <ins><b>©2024 VAHEERA15. All rights reserved</b></ins>
+- <b>[GitHub](https://github.com/VAHEERA15)</b>
 
 ## Contact
 If you have any questions or suggestions, feel free to open an issue or reach out via GitHub.
